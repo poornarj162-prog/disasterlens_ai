@@ -1,0 +1,6 @@
+{
+  "name": "DisasterLens AI",
+  "description": "Agentic AI-powered disaster assessment and emergency response system for analyzing satellite and drone imagery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
